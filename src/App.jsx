@@ -121,7 +121,7 @@ const App = () => {
 
           <div className='flex flex-wrap justify-center gap-4 mt-10'>
             <a
-              href='/alvaro.condori.en.pdf'
+              href='/alvaro.condori.pdf'
               download
               className='flex items-center gap-2 px-6 py-3 bg-indigo-600 hover:bg-indigo-500 rounded-full font-bold transition-all shadow-lg shadow-indigo-500/20 active:scale-95'>
               <FaDownload /> Descargar CV
